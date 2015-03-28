@@ -1,6 +1,4 @@
-# EventEmitter.addEventListener
-
-This method add a new listener.
+This method add a new listener or promotes existing one.
 
 ## Usage
 
