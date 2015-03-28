@@ -1,4 +1,4 @@
-# removeEventListener
+# EventEmitter.removeEventListener
 
 Removes a specified listener function from an event.
 
