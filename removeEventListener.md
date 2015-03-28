@@ -8,6 +8,11 @@ Removes a specified listener function from an event.
 emitter.removeEventListener(event, listener);
 ```
 
+## Synonyms
+
+* ``off``
+* ``removeListener``
+
 ## Arguments
 
 | Argument | Type | Required | Description |
