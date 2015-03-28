@@ -1,4 +1,4 @@
-# addEventListener
+# EventEmitter.addEventListener
 
 This method add a new listener.
 
