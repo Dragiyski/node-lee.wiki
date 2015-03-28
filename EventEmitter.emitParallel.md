@@ -1,6 +1,6 @@
 Executes all listeners for specified event in asynchronous parallel when possible. See remarks for explanation of asynchronous parallel execution.
 
-# Usage
+## Usage
 
 ```javascript
 emitter.emitParallel(event, args...);
