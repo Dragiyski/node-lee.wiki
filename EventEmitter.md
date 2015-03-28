@@ -20,15 +20,15 @@ var customEmitter = new MyEmitter();
 
 | Method(s) | Description |
 |-----------|-------------|
-| [[on|addEventListener]], [[addListener|addEventListener]], [[addEventListener]] | Adds an event listener. |
-| [[once]] | Adds an event listener that is removed when called. |
-| [[off|removeEventListener]], [[removeListener|removeEventListener]], [[removeEventListener]] | Removes event listener. |
-| [[hasListener]] | Checks if emitter has a listener on various scopes. |
-| [[getSortedListenerList]] | Get listeners for specified event as an ordered array. |
-| [[getGroupedListenerList]] | Get listeners for specified event as an ordered groups. |
-| [[getListenerDependencyList]] | Get dependency functions for specified event and listener function. |
-| [[emit]] | Emit an event, calling all listener in parallel if possible. |
-| [[emitSeries]] | Emit an event, calling all listener, awaiting each listener to complete async operation before calling the next. |
+| [[on|EventEmitter.addEventListener]], [[addListener|EventEmitter.addEventListener]], [[addEventListener|EventEmitter.addEventListener]] | Adds an event listener. |
+| [[once|EventEmitter.once]] | Adds an event listener that is removed when called. |
+| [[off|EventEmitter.removeEventListener]], [[removeListener|EventEmitter.removeEventListener]], [[removeEventListener|EventEmitter.removeEventListener]] | Removes event listener. |
+| [[hasListener|EventEmitter.hasListener]] | Checks if emitter has a listener on various scopes. |
+| [[getSortedListenerList|EventEmitter.getSortedListenerList]] | Get listeners for specified event as an ordered array. |
+| [[getGroupedListenerList|EventEmitter.getGroupedListenerList]] | Get listeners for specified event as an ordered groups. |
+| [[getListenerDependencyList|EventEmitter.getListenerDependencyList]] | Get dependency functions for specified event and listener function. |
+| [[emit|EventEmitter.emit]] | Emit an event, calling all listener in parallel if possible. |
+| [[emitSeries|EventEmitter.emitSeries]] | Emit an event, calling all listener, awaiting each listener to complete async operation before calling the next. |
 
 ## Listeners
 
