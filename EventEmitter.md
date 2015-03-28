@@ -1,5 +1,3 @@
-# EventEmitter
-
 Instances of this class can collect listeners and emit events. An instance is either directly instantiated by calling ``new EventEmitter`` or by inheritance from other class. If other classes inherit this class, they must call the ``EventEmitter`` constructor.
 
 If the ``EventEmitter`` is called without as function (without ``new`` operator), it'll return new instance of ``EventEmitter``.
