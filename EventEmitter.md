@@ -27,7 +27,7 @@ var customEmitter = new MyEmitter();
 | [[getSortedListenerList|EventEmitter.getSortedListenerList]] | Get listeners for specified event as an ordered array. |
 | [[getGroupedListenerList|EventEmitter.getGroupedListenerList]] | Get listeners for specified event as an ordered groups. |
 | [[getListenerDependencyList|EventEmitter.getListenerDependencyList]] | Get dependency functions for specified event and listener function. |
-| [[emit|EventEmitter.emit]] | Emit an event, calling all listener in parallel if possible. |
+| [[emit|EventEmitter.emitParallel]], [[emitParallel|EventEmitter.emitParallel]] | Emit an event, calling all listener in parallel if possible. |
 | [[emitSeries|EventEmitter.emitSeries]] | Emit an event, calling all listener, awaiting each listener to complete async operation before calling the next. |
 
 ## Listeners
