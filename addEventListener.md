@@ -8,6 +8,11 @@ This method add a new listener.
 emitter.addEventListener(event, listener, dependencies);
 ```
 
+## Synonyms
+
+* ``on``
+* ``addListener``
+
 ## Arguments
 
 | Argument | Type | Required | Description |
