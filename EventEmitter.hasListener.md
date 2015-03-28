@@ -1,5 +1,3 @@
-# hasListener
-
 Check if the object has any listener or specified listener function.
 
 ## Usage
