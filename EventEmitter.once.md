@@ -1,5 +1,3 @@
-# EventEmitter.once
-
 This method adds a listener that is removed automatically after it has been called.
 
 ## Usage
