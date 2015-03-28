@@ -1,5 +1,3 @@
-# getSortedListenerList
-
 Returns the listeners for specified event in topological order or the order in which they will be executed by ``emitSeries``.
 
 ## Usage
