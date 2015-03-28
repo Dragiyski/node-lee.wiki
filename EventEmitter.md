@@ -39,7 +39,7 @@ var customEmitter = new MyEmitter();
 * Listener with self-remove (called once).
 * Normal listener.
 
-A listener is a function. Adding function twice have no effect unless added as a different type.
+A listener is a function. Adding function twice have no effect unless it is promoted.
 
 ### Listener promotion
 
