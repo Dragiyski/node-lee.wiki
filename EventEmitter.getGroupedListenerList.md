@@ -1,5 +1,3 @@
-# EventEmitter.getGroupedListenerList
-
 Returns the listeners for specified event in topologically sorted groups. That the same order in which ``emit`` method would execute them.
 
 ## Usage
